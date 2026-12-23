@@ -13,6 +13,7 @@ Compare Qwen image generation and editing endpoints, then run a request with the
 ## Related Projects
 
 - [Open Generative AI](https://github.com/Anil-matcha/Open-Generative-AI) — practical generative-media API examples and model references.
+- [Qwen Image 3.5 API status](https://github.com/Anil-matcha/Qwen-Image-3.5-API) — release status (not yet announced) and live Qwen Image 3 examples.
 - [OpenAI API examples](https://github.com/Anil-matcha/OpenAI-API) — compare another unified API covering image-generation and image-editing workflows.
 - [Google Gemini Media API](https://github.com/Anil-matcha/Google-Gemini-Media-API) — image and video generation API examples.
 - [MiniMax Media API](https://github.com/Anil-matcha/MiniMax-Media-API) — video, speech, music, and image editing examples.
